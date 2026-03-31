@@ -8,10 +8,11 @@ body{
     display: flex;
     flex-direction: row;
     align-items: center;
-    color: #000;
+    color: #FFF;
     position: sticky;
     top: 0;
-    background-color: aliceblue;
+    left:0;
+    background-color: #1a1a1a;
 }
 
 ul{
